@@ -1,0 +1,46 @@
+{
+  "name": "NexoraID",
+  "symbol": "NX4D",
+  "description": "NexoraID (NX4D) is a decentralized digital identity project built on Solana. The project focuses on decentralized identity, blockchain technology, Web3 infrastructure, and secure digital ecosystems.",
+  "image": "https://raw.githubusercontent.com/dafallh85/NexoraID-NX4D/main/logo_4_blue_silver_256.png",
+  "external_url": "https://github.com/dafallh85/NexoraID-NX4D",
+  "attributes": [
+    {
+      "trait_type": "Network",
+      "value": "Solana Mainnet"
+    },
+    {
+      "trait_type": "Token Standard",
+      "value": "SPL Token"
+    },
+    {
+      "trait_type": "Token Type",
+      "value": "Fungible"
+    },
+    {
+      "trait_type": "Mint Address",
+      "value": "3FWqhQytxcPCrofGBerLu7mBoXoTMwHBnv292mzEYpmY"
+    },
+    {
+      "trait_type": "Total Supply",
+      "value": "1000000000"
+    },
+    {
+      "trait_type": "Decimals",
+      "value": "9"
+    },
+    {
+      "trait_type": "Project Category",
+      "value": "Web3 Digital Identity"
+    }
+  ],
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/dafallh85/NexoraID-NX4D/main/logo_4_blue_silver_256.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}

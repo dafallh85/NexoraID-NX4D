@@ -1,46 +1,44 @@
 {
   "name": "NexoraID",
   "symbol": "NX4D",
-  "description": "NexoraID (NX4D) is a decentralized digital identity project built on Solana. The project focuses on decentralized identity, blockchain technology, Web3 infrastructure, and secure digital ecosystems.",
+  "description": "NexoraID is a Solana-based digital identity and Web3 infrastructure project focused on decentralized identity, blockchain technology, and secure digital ecosystems.",
   "image": "https://raw.githubusercontent.com/dafallh85/NexoraID-NX4D/main/logo_4_blue_silver_256.png",
-  "external_url": "https://github.com/dafallh85/NexoraID-NX4D",
+  "external_url": "https://nexoraid4.sbs/",
+  "seller_fee_basis_points": 0,
   "attributes": [
     {
       "trait_type": "Network",
-      "value": "Solana Mainnet"
+      "value": "Solana"
     },
     {
       "trait_type": "Token Standard",
       "value": "SPL Token"
     },
     {
-      "trait_type": "Token Type",
-      "value": "Fungible"
-    },
-    {
-      "trait_type": "Mint Address",
-      "value": "3FWqhQytxcPCrofGBerLu7mBoXoTMwHBnv292mzEYpmY"
-    },
-    {
       "trait_type": "Total Supply",
       "value": "1000000000"
     },
     {
-      "trait_type": "Decimals",
-      "value": "9"
-    },
-    {
       "trait_type": "Project Category",
-      "value": "Web3 Digital Identity"
+      "value": "Digital Identity & Web3 Infrastructure"
     }
   ],
   "properties": {
-    "category": "image",
     "files": [
       {
         "uri": "https://raw.githubusercontent.com/dafallh85/NexoraID-NX4D/main/logo_4_blue_silver_256.png",
         "type": "image/png"
       }
-    ]
-  }
+    ],
+    "category": "image"
+  },
+  "website": "https://nexoraid4.sbs/",
+  "email": "nx4d@nexoraid4.sbs",
+  "github": "https://github.com/dafallh85/NexoraID-NX4D",
+  "twitter": "https://x.com/nexoraID",
+  "telegram": "https://t.me/+jpWruUzNC8g5OGU0",
+  "network": "Solana Mainnet",
+  "token_standard": "SPL Token",
+  "total_supply": 1000000000,
+  "mint_address": "3FWqhQytxcPCrofGBerLu7mBoXoTMwHBnv292mzEYpmY"
 }

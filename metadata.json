@@ -1,44 +1,44 @@
 {
-“name”: “NexoraID”,
-“symbol”: “NX4D”,
-“description”: “NexoraID is a Solana-based digital identity project exploring decentralized identity, Web3 connectivity, and digital innovation.”,
-“image”: “https://raw.githubusercontent.com/dafallh85/NexoraID-NX4D/main/logo_4_blue_silver_256.png”,
-“external_url”: “https://nexoraid4.sbs/”,
-“seller_fee_basis_points”: 0,
-“attributes”: [
-{
-“trait_type”: “Network”,
-“value”: “Solana”
-},
-{
-“trait_type”: “Token Standard”,
-“value”: “SPL Token”
-},
-{
-“trait_type”: “Total Supply”,
-“value”: “1000000000”
-},
-{
-“trait_type”: “Project Category”,
-“value”: “Decentralized Identity and Web3”
-}
-],
-“properties”: {
-“files”: [
-{
-“uri”: “https://raw.githubusercontent.com/dafallh85/NexoraID-NX4D/main/logo_4_blue_silver_256.png”,
-“type”: “image/png”
-}
-],
-“category”: “image”
-},
-“website”: “https://nexoraid4.sbs/”,
-“email”: “nx4d@nexoraid4.sbs”,
-“github”: “https://github.com/dafallh85/NexoraID-NX4D”,
-“twitter”: “https://x.com/nexoraID”,
-“telegram”: “https://t.me/+jpwruUzNC8g5OGU0”,
-“network”: “Solana Mainnet”,
-“token_standard”: “SPL Token”,
-“total_supply”: 1000000000,
-“mint_address”: “3FWqhQytxcPCrofGBerLu7mBoXoTMwHBnv292mzEYpmY”
+  "name": "NexoraID",
+  "symbol": "NX4D",
+  "description": "NexoraID is a Solana-based digital identity project focused on decentralized identity, Web3 connectivity, and digital innovation.",
+  "image": "https://raw.githubusercontent.com/dafallh85/NexoraID-NX4D/main/logo_4_blue_silver_256.png",
+  "external_url": "https://nexoraid4.sbs/",
+  "seller_fee_basis_points": 0,
+  "attributes": [
+    {
+      "trait_type": "Network",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Token Standard",
+      "value": "SPL Token"
+    },
+    {
+      "trait_type": "Total Supply",
+      "value": "1000000000"
+    },
+    {
+      "trait_type": "Project Category",
+      "value": "Decentralized Identity and Web3"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/dafallh85/NexoraID-NX4D/main/logo_4_blue_silver_256.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  },
+  "website": "https://nexoraid4.sbs/",
+  "email": "nx4d@nexoraid4.sbs",
+  "github": "https://github.com/dafallh85/NexoraID-NX4D",
+  "twitter": "https://x.com/nexoraID",
+  "telegram": "https://t.me/+jpwruUzNC8g5OGU0",
+  "network": "Solana",
+  "token_standard": "SPL Token",
+  "total_supply": 1000000000,
+  "mint_address": "3FWqhQytxcPCrofGBerLu7mBoXoTMwHBnv292mzEYpmY"
 }
